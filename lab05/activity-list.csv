@@ -1,0 +1,23 @@
+id,name,work_package,predecessors,relationship,lag_days,owner,note
+A01,Write and sign the project charter,1.1.1,,,0,PM,Result: charter signed by the sponsor
+A02,Build the WBS and the schedule baseline,1.1.2,A01,FS,0,PM,Result: plan v1.0 approved
+A03,Set up repository CI and Docker Compose,1.2.1,A02,FS,0,S2,Result: CI green on main
+A04,Design the schema and Flyway migrations,1.2.2,A03,FS,0,S1,Result: V1 applies on Postgres
+A05,Implement register login and JWT,1.2.3,A04,FS,0,S1,Result: login returns a JWT
+A06,Implement the Quiz REST API,1.3.1,A04,FS,0,S2,Result: create/read/update/delete quiz tests pass
+A07,Build the quiz editor pages,1.3.2,A06,SS,3,S4,"SS+3: pages can start once the JSON contract is agreed. Result: a quiz can be saved"
+A08,Design the session state machine,1.4.1,A04,FS,0,S1,Result: state diagram reviewed
+A09,Implement SessionRegistry and join by code,1.4.1,A08,FS,0,S1,Result: a player joins with a code
+A10,Implement question open/close and timer,1.4.1,A09,FS,0,S1,Result: server closes the question on time
+A11,Build the WebSocket client library,1.4.2,A10,SS,4,S3,"SS+4: client can start once the STOMP contract is agreed. Result: client connects and receives events"
+A12,Implement scoring and leaderboard,1.5.1,A10,FS,0,S2,Result: scoring tests pass
+A13,Build the host console page,1.4.3,"A05,A07,A11",FS,0,S3,Result: host opens and closes a question
+A14,Build the student play page,1.4.4,"A05,A11",FS,0,S4,Result: a phone joins and answers
+A15,Implement results view and CSV export,1.5.2,A12,FS,-2,S2,"Lead of 2 days: export can start once the result format is fixed. Result: CSV downloads"
+A16,Write the VPS deployment scripts,1.6.2,A03,FS,0,S2,Result: scripts run on a local test machine
+A17,Write the pilot user guide,1.6.3,A19,FF,0,S4,"FF: guide cannot be final before testing ends. Result: one-page guide"
+A18,Write integration tests for API scoring and export,1.6.1,"A06,A15",FS,0,S2,Result: tests pass in CI
+A19,Load test with 100 simulated students and fix defects,1.6.1,"A13,A14,A18",FS,0,S3,Result: load test report passes
+A20,Harden login join and input validation,1.6.1,"A05,A06",FS,0,S1,Result: invalid input is rejected
+A21,Deploy the app on the VPS,1.6.2,"A16,A19,A20,VPS",FS,0,S2,"EXTERNAL dependency: VPS provisioned by the IT department. Result: app runs on gicitc.com"
+A22,Run the pilot with 50 students,1.6.3,"A17,A21",FS,5,PM,"FS+5: visible schedule reserve before the pilot. Result: one full session played"
