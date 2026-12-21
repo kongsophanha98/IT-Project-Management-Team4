@@ -1,0 +1,27 @@
+id,name,O,M,P,E,sigma,var,duration_days,people,effort_h,comment
+A01,Write and sign the project charter,3,4,5,4.00,0.33,0.11,4,1,32,Standard charter drafting and sponsor sign-off
+A02,Build the WBS and the schedule baseline,4,5,8,5.33,0.67,0.44,5,4,160,Whole team builds WBS and baseline (4 x 40 h = 160 h; each person within 8/80 rule)
+A03,Set up repository CI and Docker Compose,2,3,5,3.17,0.50,0.25,3,1,24,"Familiar Git, CI and Docker Compose setup"
+A04,Design the schema and Flyway migrations,4,6,10,6.33,1.00,1.00,6,1,48,PostgreSQL schema design and Flyway V1 migrations
+A05,Implement register login and JWT,6,10,18,10.67,2.00,4.00,11,1,88,New tech (JWT/Spring Security): P = 1.80 x M; #1 largest variance
+A06,Implement the Quiz REST API,5,7,11,7.33,1.00,1.00,7,1,56,Quiz CRUD REST API and validation; P = 1.57 x M
+A07,Build the quiz editor pages,6,8,13,8.50,1.17,1.36,9,1,72,Multi-screen quiz editor UI built against agreed JSON contract
+A08,Design the session state machine,2,3,5,3.17,0.50,0.25,3,1,24,Session engine (1/3): state diagram and transitions
+A09,Implement SessionRegistry and join by code,4,5,8,5.33,0.67,0.44,5,1,40,Session engine (2/3): SessionRegistry and join-by-code logic
+A10,Implement question open/close and timer,4,6,11,6.50,1.17,1.36,7,1,56,"Session engine (3/3): new tech (timers/concurrency), P = 1.83 x M"
+A11,Build the WebSocket client library,5,8,13,8.33,1.33,1.78,8,1,64,New tech (STOMP/WebSocket client): P = 1.63 x M; #3 largest variance
+A12,Implement scoring and leaderboard,4,6,9,6.17,0.83,0.69,6,1,48,Scoring rules and live leaderboard aggregation
+A13,Build the host console page,6,9,13,9.17,1.17,1.36,9,1,72,Host console UI with live session controls and timer sync
+A14,Build the student play page,5,7,11,7.33,1.00,1.00,7,1,56,Mobile-first student play UI and answer submission
+A15,Implement results view and CSV export,3,5,8,5.17,0.83,0.69,5,1,40,Results summary view and CSV export (FS-2 lead from A12)
+A16,Write the VPS deployment scripts,3,4,6,4.17,0.50,0.25,4,1,32,Docker/Nginx VPS deployment scripts tested locally
+A17,Write the pilot user guide,2,3,5,3.17,0.50,0.25,3,1,24,One-page pilot user guide (FF with A19)
+A18,Write integration tests for API scoring and export,4,6,10,6.33,1.00,1.00,6,1,48,"Integration tests covering API, scoring and CSV export"
+A19,Load test with 100 simulated students and fix defects,5,8,14,8.50,1.50,2.25,9,2,144,Load test (100 simulated students) + fixes; P = 1.75 x M; 2 people x 72 h = 144 h (within 8/80); #2 largest variance
+A20,Harden login join and input validation,3,5,9,5.33,1.00,1.00,5,1,40,"Security hardening for login, join and input validation"
+A21,Deploy the app on the VPS,2,3,6,3.33,0.67,0.44,3,1,24,"VPS deploy, TLS and smoke test (external IT VPS dependency)"
+A22,Run the pilot with 50 students,2,3,5,3.17,0.50,0.25,3,4,96,Live pilot with 50 students; 4 people x 24 h = 96 h (within 8/80 rule)
+TOTAL,All 22 activities (parallel schedule duration is in cpm-table.csv),,,,130.50,,,128,,1288,Total effort feeds Lab-06 budget; formulas kept live in lab05/estimates.xlsx
+NOTE_FORMULAS,Live formulas in lab05/estimates.xlsx (rows 2-23),,,,formula: =(C2+4*D2+E2)/6,formula: =(E2-C2)/6,formula: =G2^2,"formula: =ROUND(F2,0)",,formula: =I2*J2*8,TOTAL K24: =SUM(K2:K23); ROUND used (not CEILING)
+NOTE_TOP_VAR,Three largest variances (schedule risks),,,,,,,,,,"A05 Implement register login and JWT (var=4.00, sigma=2.00); A19 Load test with 100 simulated students and fix defects (var=2.25, sigma=1.50); A11 Build the WebSocket client library (var=1.78, sigma=1.33)"
+NOTE_SANITY,Session engine check (slide 12),,,,15.00,,,15,,,A08+A09+A10 = 15.00 expected days (15 rounded days); within 12-30 d band (deck slide 12 ~19 d)
