@@ -1,0 +1,37 @@
+ID,WBS,Activity,Resource,Hours,Rate,Labour,NonLabour,Total,Weeks
+A01,2,Repository and Maven project on Spring Boot 4.1,Student,6,5,30,0,30,1
+A02,2,Docker Compose with PostgreSQL and Flyway V1,Student,8,5,40,0,40,1
+A03,2,CI workflow and Actuator health,Student,10,5,50,0,50,1
+A04,3,User entity and registration,Student,16,5,80,0,80,2
+A05,3,JWT filter and role checks,Student,20,5,100,0,100,2
+A06,3,Login and register pages,Student,12,5,60,0,60,2
+A07,4,Quiz and Question entities with validation,Student,16,5,80,0,80,3
+A08,4,Quiz CRUD REST API endpoints,Student,32,5,160,0,160,3-4
+A09,4,Quiz editor pages and JSON contract wiring,Student,32,5,160,0,160,3-4
+A10,4,"Question ordering, timer settings and draft save",Student,16,5,80,0,80,4
+A11,5,Session state machine and STOMP contract design,Student,20,5,100,0,100,5
+A12,5,"SessionRegistry, join by code and question timer",Student,40,5,200,0,200,5-6
+A13,5,WebSocket client library and host console page,Student,40,5,200,0,200,5-6
+A14,5,Student play page and real-time answer submission,Student,20,5,100,0,100,6
+A15,6,Scoring rules and time-bonus calculation,Student,16,5,80,0,80,7
+A16,6,Live leaderboard broadcast and ranking,Student,24,5,120,0,120,7
+A17,6,Automated test suites for scoring and leaderboard,Student,16,5,80,0,80,7
+A18,7,Results summary REST API and aggregation,Student,16,5,80,0,80,8
+A19,7,Results overview page and per-question charts,Student,16,5,80,0,80,8
+A20,7,CSV and PDF results export,Student,16,5,80,0,80,8
+A21,8,"In-app notifications, reconnect banners and toasts",Student,12,5,60,0,60,9
+A22,8,Question media upload and UI polish,Student,8,5,40,0,40,9
+A23,8,"Session chat, guest join and stretch features",Student,20,5,100,0,100,10
+A24,9,"Integration tests for API, scoring and export",Student,16,5,80,0,80,11
+A25,9,Load test with 100 simulated students,Student,16,5,80,0,80,11-12
+A26,9,Defect triage and fixes from load testing,Student,16,5,80,0,80,11-12
+A27,9,"Security hardening for login, join and validation",Student,16,5,80,0,80,12
+A28,10,Write pilot user guide and host runbook,Student,16,5,80,0,80,13
+A29,10,"VPS deployment scripts, TLS setup and smoke test",Student,12,5,60,0,60,13
+A30,10,Run pilot with 50 students and export results,Student,24,5,120,0,120,14
+P01,1,Weekly supervision and status meeting (2 h x 14 wk),Lecturer,28,20,560,0,560,1-14
+P02,1,Weekly stand-ups (0.5 h x 4 students x 14 wk),Student,28,5,140,0,140,1-14
+N01,11,Linode Shared 4 GB VPS (4 monthly bills),Cash,0,0,0,100,100,1-14
+N02,11,Domain gicitc.com (annual renewal),Cash,0,0,0,15,15,1
+N03,11,Paid tools (icon set and load-test credit),Cash,0,0,0,45,45,3
+TOTAL,,Grand total (formulas kept live in lab06/estimate.xlsx),,604,,3440,160,3600,1-14
