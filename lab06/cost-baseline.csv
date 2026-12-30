@@ -1,0 +1,38 @@
+ID,Activity,Total,W1,W2,W3,W4,W5,W6,W7,W8,W9,W10,W11,W12,W13,W14,Check
+A01,Repository and Maven project on Spring Boot 4.1,30,30,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A02,Docker Compose with PostgreSQL and Flyway V1,40,40,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A03,CI workflow and Actuator health,50,50,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+A04,User entity and registration,80,0,80,0,0,0,0,0,0,0,0,0,0,0,0,0
+A05,JWT filter and role checks,100,0,100,0,0,0,0,0,0,0,0,0,0,0,0,0
+A06,Login and register pages,60,0,60,0,0,0,0,0,0,0,0,0,0,0,0,0
+A07,Quiz and Question entities with validation,80,0,0,80,0,0,0,0,0,0,0,0,0,0,0,0
+A08,Quiz CRUD REST API endpoints,160,0,0,80,80,0,0,0,0,0,0,0,0,0,0,0
+A09,Quiz editor pages and JSON contract wiring,160,0,0,80,80,0,0,0,0,0,0,0,0,0,0,0
+A10,"Question ordering, timer settings and draft save",80,0,0,0,80,0,0,0,0,0,0,0,0,0,0,0
+A11,Session state machine and STOMP contract design,100,0,0,0,0,100,0,0,0,0,0,0,0,0,0,0
+A12,"SessionRegistry, join by code and question timer",200,0,0,0,0,100,100,0,0,0,0,0,0,0,0,0
+A13,WebSocket client library and host console page,200,0,0,0,0,100,100,0,0,0,0,0,0,0,0,0
+A14,Student play page and real-time answer submission,100,0,0,0,0,0,100,0,0,0,0,0,0,0,0,0
+A15,Scoring rules and time-bonus calculation,80,0,0,0,0,0,0,80,0,0,0,0,0,0,0,0
+A16,Live leaderboard broadcast and ranking,120,0,0,0,0,0,0,120,0,0,0,0,0,0,0,0
+A17,Automated test suites for scoring and leaderboard,80,0,0,0,0,0,0,80,0,0,0,0,0,0,0,0
+A18,Results summary REST API and aggregation,80,0,0,0,0,0,0,0,80,0,0,0,0,0,0,0
+A19,Results overview page and per-question charts,80,0,0,0,0,0,0,0,80,0,0,0,0,0,0,0
+A20,CSV and PDF results export,80,0,0,0,0,0,0,0,80,0,0,0,0,0,0,0
+A21,"In-app notifications, reconnect banners and toasts",60,0,0,0,0,0,0,0,0,60,0,0,0,0,0,0
+A22,Question media upload and UI polish,40,0,0,0,0,0,0,0,0,40,0,0,0,0,0,0
+A23,"Session chat, guest join and stretch features",100,0,0,0,0,0,0,0,0,0,100,0,0,0,0,0
+A24,"Integration tests for API, scoring and export",80,0,0,0,0,0,0,0,0,0,0,80,0,0,0,0
+A25,Load test with 100 simulated students,80,0,0,0,0,0,0,0,0,0,0,40,40,0,0,0
+A26,Defect triage and fixes from load testing,80,0,0,0,0,0,0,0,0,0,0,40,40,0,0,0
+A27,"Security hardening for login, join and validation",80,0,0,0,0,0,0,0,0,0,0,0,80,0,0,0
+A28,Write pilot user guide and host runbook,80,0,0,0,0,0,0,0,0,0,0,0,0,80,0,0
+A29,"VPS deployment scripts, TLS setup and smoke test",60,0,0,0,0,0,0,0,0,0,0,0,0,60,0,0
+A30,Run pilot with 50 students and export results,120,0,0,0,0,0,0,0,0,0,0,0,0,0,120,0
+P01,Weekly supervision and status meeting (2 h x 14 wk),560,40,40,40,40,40,40,40,40,40,40,40,40,40,40,0
+P02,Weekly stand-ups (0.5 h x 4 students x 14 wk),140,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0
+N01,Linode Shared 4 GB VPS (4 monthly bills),100,25,0,0,0,25,0,0,0,25,0,0,0,25,0,0
+N02,Domain gicitc.com (annual renewal),15,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N03,Paid tools (icon set and load-test credit),45,0,0,45,0,0,0,0,0,0,0,0,0,0,0,0
+Weekly PV,Planned value per week (USD),3600,210,290,335,290,375,350,330,290,175,150,210,210,215,170,0
+Cumulative PV,Cumulative planned value (S-curve),,210,500,835,1125,1500,1850,2180,2470,2645,2795,3005,3215,3430,3600,
