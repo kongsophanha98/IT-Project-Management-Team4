@@ -63,3 +63,34 @@ The Lab-01 charter figure of about 3,000 USD was a ROM estimate.
 - **Lab room, campus Wi-Fi, electricity and shared CI:** indirect costs already provided by the institution and not allocated to this project.
 - **GitHub organisation:** shared by the institution, with no separate charge to this project.
 - **Lecturer's base salary:** not allocated; only the supervision hours are costed, at the notional rate.
+
+## 3. Estimating approach
+- Bottom-up: PERT hours per activity x rate, plus cash items, rolled up by WBS element.
+- Parametric cross-check: 120 story points x 6 h x 5 USD.
+- Accuracy: definitive (-5/+10 %) for the estimate and baseline; budgetary (-15/+30 %) for forecasts and TCO.
+
+## 4. Baseline and reserves
+| Layer | USD | Owner |
+|---|---:|---|
+| Cost estimate | 3,600 | PM |
+| Contingency | 250 | PM, released through the change log |
+| Cost baseline | 3,850 | PM, changes by CCB |
+| Management reserve | 385 | Sponsor, released on request |
+| Project budget | 4,235 | Sponsor |
+
+Funding tranches: 2,200 at kick-off, 1,100 after the MVP demo (end of week 7), 935 after the load test (end of week 12).
+
+## 5. Measurement and reporting
+| WBS | EV rule |
+|---|---|
+| 1 Project management | Level of effort |
+| 2, 3, 8, 9, 10 | 0/100 |
+| 4, 5 | 50/50 |
+| 6 | Percent of test suites green |
+| 7 | Weighted milestones, 4 x 25 % |
+| 11 Non-labour | Earned when paid |
+
+The PM reports PV, EV, AC, SPI, CPI and EAC every week to the sponsor and the team. Thresholds: green >= 0.95, amber 0.85 to below 0.95, red < 0.85.
+
+## 6. Change control
+The PM approves requests up to 100 USD from contingency. Larger amounts and baseline changes go to the CCB (sponsor and PM). Every request gets an estimate and a change-log entry.
